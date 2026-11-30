@@ -5,6 +5,8 @@ Live link: https://b-buer-nova.github.io/ITE170-Buer-Capstone/
 
 I did not utilize AI to alter or read the code for the creation of this project.
 
+<a href='citations.md'>Click to view citations</a>
+
 ## Due Dates
 - __&check;__ index.html due November 15th, Sun.
 - __&check;__ about.html due November 20th, Fri.
@@ -42,3 +44,9 @@ tailored :root section and changed any non-variable colors to a variable in the 
 - updated links on contact.html
 - created and linked Formspree to contact.html
 - added audio and song covers to multimedia.html
+
+### November 30th
+- updated and added images to multimedia.html
+- reorganized images and media folders
+- updated img src across webpages accordingly
+- updated 
