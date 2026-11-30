@@ -3,9 +3,9 @@ ITE 170 Capstone Website upload. Created with template provided by Dr. Gilliam
 
 Live link: https://b-buer-nova.github.io/ITE170-Buer-Capstone/
 
-I did not utilize AI to alter or read the code for the creation of this project.
-
 Citations: <a href='citations.md'>citations.md</a>
+
+I did not utilize AI to alter or read the code for the creation of this project.
 
 ## Due Dates
 - __&check;__ index.html due November 15th, Sun.
