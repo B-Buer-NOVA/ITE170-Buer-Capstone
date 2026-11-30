@@ -5,7 +5,7 @@ Live link: https://b-buer-nova.github.io/ITE170-Buer-Capstone/
 
 I did not utilize AI to alter or read the code for the creation of this project.
 
-<a href='citations.md'>Click to view citations</a>
+Citations: <a href='citations.md'>citations.md</a>
 
 ## Due Dates
 - __&check;__ index.html due November 15th, Sun.
@@ -15,7 +15,7 @@ I did not utilize AI to alter or read the code for the creation of this project.
 - contact.html due December 4th, Fri
 - final deployment due December 10th, Thurs.
 
-## major changes to template
+## Major changes to Template
 Condensed majority of CSS into one file for easy editing
 
 index.html deviated from formatting of other html documents (nav html organization, nav-toggle JavaScript, and navigation CSS); I copied the HTML and JavaScript over to each html doc so they would match. Also updated the 'class="active"' tags accordingly
@@ -49,4 +49,4 @@ tailored :root section and changed any non-variable colors to a variable in the 
 - updated and added images to multimedia.html
 - reorganized images and media folders
 - updated img src across webpages accordingly
-- updated 
+- updated citations.md and added link to in on webpage and README.md
