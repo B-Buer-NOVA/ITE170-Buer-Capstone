@@ -11,8 +11,8 @@ I did not utilize AI to alter or read the code for the creation of this project.
 - __&check;__ index.html due November 15th, Sun.
 - __&check;__ about.html due November 20th, Fri.
 - __&check;__ projects.html due November 24th, Tues.
-- multimedia.html due November 30th, 
-- contact.html due December 4th, Fri
+- __&check;__ multimedia.html due November 30th, Mon.
+- contact.html due December 4th, Fri.
 - final deployment due December 10th, Thurs.
 
 ## Major changes to Template
@@ -50,3 +50,6 @@ tailored :root section and changed any non-variable colors to a variable in the 
 - reorganized images and media folders
 - updated img src across webpages accordingly
 - updated citations.md and added link to in on webpage and README.md
+
+### December 1st
+- uploaded and updated hero image for contact.html
