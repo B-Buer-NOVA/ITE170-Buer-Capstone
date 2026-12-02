@@ -57,3 +57,4 @@ tailored :root section and changed any non-variable colors to a variable in the 
 ### December 2nd
 - updates pages with Professor's feedback
 - reduced image file sizes
+- added three photos I took myself to multimedia.html
