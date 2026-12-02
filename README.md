@@ -8,11 +8,11 @@ Citations: <a href='citations.md'>citations.md</a>
 I did not utilize AI to alter or read the code for the creation of this project.
 
 ## Due Dates
-- __&check;__ index.html due November 15th, Sun.
-- __&check;__ about.html due November 20th, Fri.
-- __&check;__ projects.html due November 24th, Tues.
-- __&check;__ multimedia.html due November 30th, Mon.
-- contact.html due December 4th, Fri.
+- __&check;__ <a href="https://b-buer-nova.github.io/ITE170-Buer-Capstone/index.html" target="_blank">index.html</a> due November 15th, Sun.
+- __&check;__ <a href="https://b-buer-nova.github.io/ITE170-Buer-Capstone/about.html" target="_blank">about.html</a> due November 20th, Fri.
+- __&check;__ <a href="https://b-buer-nova.github.io/ITE170-Buer-Capstone/projects.html" target="_blank">projects.html</a> due November 24th, Tues.
+- __&check;__ <a href="https://b-buer-nova.github.io/ITE170-Buer-Capstone/multimedia.html" target="_blank">multimedia.html</a> due November 30th, Mon.
+- <a href="https://b-buer-nova.github.io/ITE170-Buer-Capstone/contact.html" target="_blank">contact.html</a> due December 4th, Fri.
 - final deployment due December 10th, Thurs.
 
 ## Major changes to Template
@@ -53,3 +53,6 @@ tailored :root section and changed any non-variable colors to a variable in the 
 
 ### December 1st
 - uploaded and updated hero image for contact.html
+
+### December 2nd
+- reduce file sizes
