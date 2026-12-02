@@ -55,4 +55,5 @@ tailored :root section and changed any non-variable colors to a variable in the 
 - uploaded and updated hero image for contact.html
 
 ### December 2nd
-- reduce file sizes
+- updates pages with Professor's feedback
+- reduced image file sizes
